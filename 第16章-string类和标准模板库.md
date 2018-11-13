@@ -1,0 +1,9 @@
+# 本章内容包括
+* 标准C++string类
+* 模板auto_ptr、unique_ptr和shared_ptr
+* 标准模板库（STL）
+* 容器类
+* 迭代器
+* 函数对象（functor）
+* STL算法
+* 模板initializer_list
